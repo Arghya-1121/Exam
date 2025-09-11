@@ -1,0 +1,16 @@
+{
+    "autoSave": "AfterDelay",
+    "autoSave.delay": 500,
+    "backend.enable.k2": true,
+    "compose.previews.android.enabled": true,
+    "rust-analyzer.cargo.autoreload": true,
+    "backend.maxHeapSizeMb": 1024,
+    "excluded": [],
+    "editor.formatOnSave": true,
+    "plugins": [
+        {
+            "type": "add",
+            "pluginName": "fleet.vim"
+        }
+    ]
+}
